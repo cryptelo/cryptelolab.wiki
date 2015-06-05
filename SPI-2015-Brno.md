@@ -1,0 +1,2 @@
+* Presentation Data Protection in the Cloud ([PDF](https://github.com/cryptelo/cryptelolab/blob/master/Data%20protection%20in%20cloud/SPI%202015%20Data%20Protection%20in%20the%20Cloud%20Klima%20Baros.pdf)), [Vlastimil Klíma](http://cryptography.hyperlink.cz/) and Martin Baroš (invited speakers)
+* Presentation Encrypted cloud storage for modern business ([PDF](https://github.com/cryptelo/cryptelolab/blob/master/Data%20protection%20in%20cloud/SPI%202015%20Data%20Protection%20in%20the%20Cloud%20Klima%20Baros.pdf)), Martina Hupková and Martin Baroš
